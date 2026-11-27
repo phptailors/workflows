@@ -51,7 +51,7 @@ abstract class AbstractOptionsDefinerTestCase extends TestCase
     {
         $processor = new Processor();
 
-        $config = static::getConfiguration();
+        $config = self::getConfiguration();
 
         try {
             $processedConfig = $processor->processConfiguration($config, $inputs);
